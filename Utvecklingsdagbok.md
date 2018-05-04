@@ -11,6 +11,7 @@
 * Vad för problem förväntar du dig stöta på?
   * Nåt kommer la fucka upp..
 
+***
 
 * Datum
   * 27/04/18
@@ -24,6 +25,7 @@
 * Vad för problem förväntar du dig stöta på?
   * Inga för tillfället, det borde flyta på.
 
+***
 
 * Datum
   * 28/04/18
@@ -37,6 +39,7 @@
 * Vad för problem förväntar du dig stöta på?
   * Komma på en bra lösning till hur jag ska lägga till röstning.
 
+***
 
 * Datum
   * 29/04/18
@@ -49,6 +52,7 @@
 * Vad för problem förväntar du dig stöta på?
   * Komma på hur jag ska visa inlägg gjorda i kanaler som användaren är medlem i.
 
+***
 
 * Datum
   * 30/04/18
@@ -62,6 +66,7 @@
 * Vad för problem förväntar du dig stöta på?
   * ¯\_(ツ)_/¯
 
+***
 
 * Datum
   * 02/05/18
@@ -74,6 +79,7 @@
 * Vad för problem förväntar du dig stöta på?
   * Inga problem, borde flyta på.
 
+***
 
 * Datum
   * 03/05/18
